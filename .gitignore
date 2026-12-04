@@ -16,6 +16,8 @@
 !/conf/
 !/notebooks/
 !/org/
+!/org/train/
+!/org/train/odr/
 !/src/
 !/tests/
 !/reports
